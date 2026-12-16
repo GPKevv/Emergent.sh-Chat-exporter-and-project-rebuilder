@@ -1,0 +1,9 @@
+# Never commit exports or rebuilt projects: they may contain API keys, tokens and passwords
+emergent-*.txt
+emergent-completo*.txt
+project/
+progetto/
+out/
+__pycache__/
+*.pyc
+.DS_Store
